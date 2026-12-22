@@ -9,14 +9,15 @@ Versiones compiladas para Windows de 64 bits. Cada programa busca aquí sus actu
 
 ## Instalar
 
-1. En [Releases](https://github.com/Excelencia2026/metaproject-programas/releases) baja **Instalar-Metaproject.zip** y ábrelo.
-2. Doble clic en **Instalar Metaproject.cmd**. No pide permisos de administrador.
+1. En [Releases](https://github.com/Excelencia2026/metaproject-programas/releases) baja el zip del programa.
+2. Descomprímelo en una carpeta tuya, por ejemplo Documentos\MetaCAD.
+3. Abre `metacad.exe` o `metabim.exe`. No pide permisos de administrador.
 
-Quedan los programas en el menú Inicio, con el conector que los une a la web de Metaproject.
+El equipo de Metaproject los instala con el conector que se descarga desde su web.
 
 ## Actualizar
 
-En cada programa: **Ayuda → Buscar actualizaciones** (en MetaBIM, menú **Archivo**).
+Al abrir, cada programa avisa si hay una versión nueva. También puedes pedirlo: en MetaCAD, **Ayuda → Buscar actualizaciones**; en MetaBIM, **Buscar actualizaciones** en la pantalla de inicio.
 
 ## Licencias
 
